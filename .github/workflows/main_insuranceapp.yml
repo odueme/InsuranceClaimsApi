@@ -24,7 +24,7 @@ jobs:
           dotnet-version: '11.x'
 
       - name: Build with dotnet
-        run: dotnet build InsuranceClaimsApi/InsuranceClaimsApi.csproj --configuration Release 
+        run: dotnet build InsuranceClaimsApi.Tests/InsuranceClaimsApi.csproj --configuration Release 
 
       - name: Test
         run: dotnet test InsuranceClaimsApi/InsuranceClaimsApi.Tests.csproj --configuration Release
